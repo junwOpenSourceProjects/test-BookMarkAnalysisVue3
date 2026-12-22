@@ -19,8 +19,9 @@
   },
   "devDependencies": {
     "@iconify-json/ph": "^1.2.2",
-    "@tanstack/vue-table": "^9.3.3",
+    "@tanstack/vue-table": "^9.3.6",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3"
-  }
+    "typescript": "^7.1.2"
+  },
+  "packageManager": "pnpm@12.30.1"
 }
