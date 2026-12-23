@@ -40,7 +40,7 @@ graph LR
 
 ## 技术栈
 
-- **框架**：Nuxt 4.4.8
+- **框架**：Nuxt 4.7.1
 - **UI 框架**：Vue 3 + Vue Router
 - **组件库**：@nuxt/ui v4
 - **语言**：TypeScript
